@@ -1,0 +1,6 @@
+{
+  "name": "Loading Screen Studio",
+  "description": "An interactive playground to design and export premium, ultra-smooth loading animations with liquid motion, glassmorphism, and subtle particles.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
